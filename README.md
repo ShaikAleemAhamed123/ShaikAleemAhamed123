@@ -7,57 +7,91 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to_SDE--2-Backend_%26_Full--Stack-0B6B53?style=flat-square" alt="Open to SDE-2, backend and full-stack roles" />
+  <img src="https://img.shields.io/badge/Open_to_SDE--2-Backend_%26_Full--Stack-0B6B53?style=flat-square&labelColor=0C0F14&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIgZmlsbD0iIzNkZGM5NyIgb3BhY2l0eT0iLjI4Ii8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iNSIgZmlsbD0iIzNkZGM5NyIvPjwvc3ZnPg%3D%3D" alt="Open to SDE-2, backend and full-stack roles" />
 </p>
 
 <p align="center">
-  <a href="https://portfolio-ui-j3y5.onrender.com"><img src="https://img.shields.io/badge/Portfolio-2D3FE0?style=flat-square" alt="Portfolio" /></a>
-  <a href="https://portfolio-ui-j3y5.onrender.com/Aleem_Ahamed_Shaik_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2D3FE0?style=flat-square" alt="Resume" /></a>
-  <a href="https://www.linkedin.com/in/aleem-ahamed-shaik-81123a1ab/"><img src="https://img.shields.io/badge/LinkedIn-2D3FE0?style=flat-square" alt="LinkedIn" /></a>
-  <a href="mailto:shaikaleemahamed786@gmail.com"><img src="https://img.shields.io/badge/Email-2D3FE0?style=flat-square" alt="Email" /></a>
+  <a href="https://portfolio-ui-j3y5.onrender.com"><img src="https://img.shields.io/badge/Portfolio-2D3FE0?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1LjMgMTUuMyAwIDAgMSA0IDEwIDE1LjMgMTUuMyAwIDAgMS00IDEwIDE1LjMgMTUuMyAwIDAgMS00LTEwIDE1LjMgMTUuMyAwIDAgMSA0LTEweiIvPjwvc3ZnPg%3D%3D" alt="Portfolio" /></a>
+  <a href="https://portfolio-ui-j3y5.onrender.com/Aleem_Ahamed_Shaik_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2D3FE0?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE0IDJINmEyIDIgMCAwIDAtMiAydjE2YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMlY4eiIvPjxwYXRoIGQ9Ik0xNCAydjZoNk04IDEzaDhNOCAxN2g1Ii8%2BPC9zdmc%2B" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/aleem-ahamed-shaik-81123a1ab/"><img src="https://img.shields.io/badge/LinkedIn-2D3FE0?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjQgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNHpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyNSAweiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
+  <a href="mailto:shaikaleemahamed786@gmail.com"><img src="https://img.shields.io/badge/Email-2D3FE0?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMiIgeT0iNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE2IiByeD0iMiIvPjxwYXRoIGQ9Im0yMiA3LTguOTcgNS43YTEuOTQgMS45NCAwIDAgMS0yLjA2IDBMMiA3Ii8%2BPC9zdmc%2B" alt="Email" /></a>
 </p>
 
-Backend and full-stack engineer in Bengaluru, currently at Deutsche Bank. I build payment systems, React interfaces, and applied-AI tooling — with a bias toward concurrency safety, observability, and clarity. Here you'll find what I'm building in the open.
+Hi, I'm Aleem 👋 — a backend and full-stack engineer in Bengaluru, currently at Deutsche Bank. I build payment systems, React interfaces, and applied-AI tooling with a bias toward concurrency safety, observability, and clarity. Here you'll find what I'm building in the open.
 
-## Selected work
+## 🚀 Selected work
 
-- **[Fintech Banking Core](https://github.com/ShaikAleemAhamed123/spring-dev)** · `Java` `Spring Boot` `React` `OpenTelemetry`<br>
+- 🏦 **[Fintech Banking Core](https://github.com/ShaikAleemAhamed123/spring-dev)** · `Java` `Spring Boot` `React` `OpenTelemetry`<br>
   Retail banking backend and React console for safe concurrent money movement: idempotent transfers, deadlock-safe locking, isolated audit trails, and OIDC auth. **Zero duplicate debits under retries.**
 
-- **[spring-dev Cloud & GitOps Platform](https://github.com/ShaikAleemAhamed123/spring-dev)** · `Java` `Spring Boot` `Terraform` `Docker` `Grafana` `k6`<br>
+- ☁️ **[spring-dev Cloud & GitOps Platform](https://github.com/ShaikAleemAhamed123/spring-dev)** · `Java` `Spring Boot` `Terraform` `Docker` `Grafana` `k6`<br>
   Modular starter suite and GitOps platform with deterministic Blueprints across four environments, drift and secret checks, dependency-aware PR CI, portable dashboards, and load-test reporting. **Zero hand-edited Blueprint drift.**
 
-- **[Splitwise / Utility Master](https://utility-master.netlify.app/)** · `Java` `Spring Boot` `React` `PostgreSQL` `Docker`<br>
+- 💸 **[Splitwise / Utility Master](https://utility-master.netlify.app/)** · `Java` `Spring Boot` `React` `PostgreSQL` `Docker`<br>
   Collaborative expense-splitting platform with a JWT-secured REST API, multi-database persistence, and a responsive React client.  
-  [Live demo](https://utility-master.netlify.app/) · [API repo](https://github.com/ShaikAleemAhamed123/utilityAPI) · [UI repo](https://github.com/ShaikAleemAhamed123/utility_master)
+  🌐 [Live demo](https://utility-master.netlify.app/) · ⚙️ [API repo](https://github.com/ShaikAleemAhamed123/utilityAPI) · 🖥️ [UI repo](https://github.com/ShaikAleemAhamed123/utility_master)
 
-### Hackathons
+### 🏆 Hackathons
 
-- **HiveMind** — 4th place, DB Global 24-Hour Hackathon 2026 · `FastAPI` `Google ADK` `React` `ELK`<br>
+- 🧠 **HiveMind** — 🏅 4th place, DB Global 24-Hour Hackathon 2026 · `FastAPI` `Google ADK` `React` `ELK`<br>
   Turns unfamiliar repositories into interactive dependency graphs and guided architecture tours. Co-led with Premchand Maddikuntla.
 
-- **FinCoach AI** — DB Global Hackathon 2025 · `Google ADK` `FastAPI` `React` `Terraform`<br>
+- 💡 **FinCoach AI** — DB Global Hackathon 2025 · `Google ADK` `FastAPI` `React` `Terraform`<br>
   Personalized financial guidance across student loans, budgeting, savings, and subsidies. Co-led with Premchand Maddikuntla.
 
-## Toolkit
+## 🛠️ Toolkit
 
-**Backend & Systems**  
-Java · Spring Boot · Temporal · Python · FastAPI · REST · gRPC · PostgreSQL · MongoDB
+**⚙️ Backend & Systems**
+<p>
+  <img src="https://img.shields.io/badge/Java-0B6B53?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-0B6B53?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Temporal-0B6B53?style=flat-square&logo=temporal&logoColor=white" alt="Temporal" />
+  <img src="https://img.shields.io/badge/Python-0B6B53?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-0B6B53?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/REST-0B6B53?style=flat-square&logo=swagger&logoColor=white" alt="REST" />
+  <img src="https://img.shields.io/badge/gRPC-0B6B53?style=flat-square" alt="gRPC" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0B6B53?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-0B6B53?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
 
-**Frontend & UI**  
-React · TypeScript · JavaScript · Vite · Tailwind CSS · shadcn/ui · Zustand
+**🎨 Frontend & UI**
+<p>
+  <img src="https://img.shields.io/badge/React-2D3FE0?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-2D3FE0?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-2D3FE0?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Vite-2D3FE0?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-2D3FE0?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-2D3FE0?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/Zustand-2D3FE0?style=flat-square" alt="Zustand" />
+</p>
 
-**Cloud & Observability**  
-OpenTelemetry · Grafana · Prometheus · New Relic · Terraform · Kubernetes · Docker · GitHub Actions · GCP
+**☁️ Cloud & Observability**
+<p>
+  <img src="https://img.shields.io/badge/OpenTelemetry-B45309?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/Grafana-B45309?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Prometheus-B45309?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/New_Relic-B45309?style=flat-square&logo=newrelic&logoColor=white" alt="New Relic" />
+  <img src="https://img.shields.io/badge/Terraform-B45309?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Kubernetes-B45309?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Docker-B45309?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-B45309?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GCP-B45309?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP" />
+</p>
 
-**Applied AI**  
-Vertex AI · Google ADK · RAG · Multi-Agent Systems · AI Evaluation
+**🤖 Applied AI**
+<p>
+  <img src="https://img.shields.io/badge/Vertex_AI-6D28D9?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI" />
+  <img src="https://img.shields.io/badge/Google_ADK-6D28D9?style=flat-square&logo=googlegemini&logoColor=white" alt="Google ADK" />
+  <img src="https://img.shields.io/badge/RAG-6D28D9?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Multi--Agent_Systems-6D28D9?style=flat-square" alt="Multi-Agent Systems" />
+  <img src="https://img.shields.io/badge/AI_Evaluation-6D28D9?style=flat-square" alt="AI Evaluation" />
+</p>
 
-Full toolkit on my [portfolio](https://portfolio-ui-j3y5.onrender.com).
+Explore the full interactive toolkit on my [portfolio](https://portfolio-ui-j3y5.onrender.com) →
 
 ---
 
 <p align="center">
-  <strong>Open to SDE-2, backend &amp; full-stack roles.</strong><br />
-  <a href="mailto:shaikaleemahamed786@gmail.com">Email</a> · <a href="https://portfolio-ui-j3y5.onrender.com">Portfolio</a> · <a href="https://www.linkedin.com/in/aleem-ahamed-shaik-81123a1ab/">LinkedIn</a>
+  <strong>💬 Open to SDE-2, backend &amp; full-stack roles.</strong><br />
+  <a href="mailto:shaikaleemahamed786@gmail.com">📧 Email</a> · <a href="https://portfolio-ui-j3y5.onrender.com">🌐 Portfolio</a> · <a href="https://www.linkedin.com/in/aleem-ahamed-shaik-81123a1ab/">💼 LinkedIn</a>
 </p>
