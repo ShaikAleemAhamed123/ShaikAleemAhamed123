@@ -43,48 +43,48 @@ Hi, I'm Aleem 👋 — a backend and full-stack engineer in Bengaluru, currently
 
 **⚙️ Backend & Systems**
 <p>
-  <img src="https://img.shields.io/badge/Java-0B6B53?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-0B6B53?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Temporal-0B6B53?style=flat-square&logo=temporal&logoColor=white" alt="Temporal" />
-  <img src="https://img.shields.io/badge/Python-0B6B53?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-0B6B53?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/REST-0B6B53?style=flat-square&logo=swagger&logoColor=white" alt="REST" />
-  <img src="https://img.shields.io/badge/gRPC-0B6B53?style=flat-square" alt="gRPC" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0B6B53?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-0B6B53?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=F89820" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Temporal-141414?style=flat-square&logo=temporal&logoColor=white" alt="Temporal" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/REST-499B4A?style=flat-square&logo=swagger&logoColor=white" alt="REST" />
+  <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" alt="gRPC" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
 
 **🎨 Frontend & UI**
 <p>
-  <img src="https://img.shields.io/badge/React-2D3FE0?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-2D3FE0?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-2D3FE0?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vite-2D3FE0?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-2D3FE0?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/shadcn%2Fui-2D3FE0?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
-  <img src="https://img.shields.io/badge/Zustand-2D3FE0?style=flat-square" alt="Zustand" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111318" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-18181B?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand" />
 </p>
 
 **☁️ Cloud & Observability**
 <p>
-  <img src="https://img.shields.io/badge/OpenTelemetry-B45309?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
-  <img src="https://img.shields.io/badge/Grafana-B45309?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/Prometheus-B45309?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/New_Relic-B45309?style=flat-square&logo=newrelic&logoColor=white" alt="New Relic" />
-  <img src="https://img.shields.io/badge/Terraform-B45309?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Kubernetes-B45309?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Docker-B45309?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-B45309?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/GCP-B45309?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-1E293B?style=flat-square&logo=opentelemetry&logoColor=F5A800" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/New_Relic-008C99?style=flat-square&logo=newrelic&logoColor=white" alt="New Relic" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP" />
 </p>
 
 **🤖 Applied AI**
 <p>
-  <img src="https://img.shields.io/badge/Vertex_AI-6D28D9?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI" />
+  <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI" />
   <img src="https://img.shields.io/badge/Google_ADK-6D28D9?style=flat-square&logo=googlegemini&logoColor=white" alt="Google ADK" />
-  <img src="https://img.shields.io/badge/RAG-6D28D9?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Multi--Agent_Systems-6D28D9?style=flat-square" alt="Multi-Agent Systems" />
-  <img src="https://img.shields.io/badge/AI_Evaluation-6D28D9?style=flat-square" alt="AI Evaluation" />
+  <img src="https://img.shields.io/badge/RAG-4F46E5?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Multi--Agent_Systems-7C3AED?style=flat-square" alt="Multi-Agent Systems" />
+  <img src="https://img.shields.io/badge/AI_Evaluation-0D9488?style=flat-square" alt="AI Evaluation" />
 </p>
 
 Explore the full interactive toolkit on my [portfolio](https://portfolio-ui-j3y5.onrender.com) →
