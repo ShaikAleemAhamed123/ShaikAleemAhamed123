@@ -43,48 +43,48 @@ Hi, I'm Aleem 👋 — a backend and full-stack engineer in Bengaluru, currently
 
 **⚙️ Backend & Systems**
 <p>
-  <img src="https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=F89820" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Temporal-141414?style=flat-square&logo=temporal&logoColor=white" alt="Temporal" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/REST-499B4A?style=flat-square&logo=swagger&logoColor=white" alt="REST" />
-  <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" alt="gRPC" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/java-dark.svg" /><img src="./assets/skills/java-light.svg" height="24" align="absmiddle" alt="Java" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/spring-boot-dark.svg" /><img src="./assets/skills/spring-boot-light.svg" height="24" align="absmiddle" alt="Spring Boot" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/temporal-dark.svg" /><img src="./assets/skills/temporal-light.svg" height="24" align="absmiddle" alt="Temporal" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/python-dark.svg" /><img src="./assets/skills/python-light.svg" height="24" align="absmiddle" alt="Python" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/fastapi-dark.svg" /><img src="./assets/skills/fastapi-light.svg" height="24" align="absmiddle" alt="FastAPI" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/rest-dark.svg" /><img src="./assets/skills/rest-light.svg" height="24" align="absmiddle" alt="REST" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/grpc-dark.svg" /><img src="./assets/skills/grpc-light.svg" height="24" align="absmiddle" alt="gRPC" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/postgresql-dark.svg" /><img src="./assets/skills/postgresql-light.svg" height="24" align="absmiddle" alt="PostgreSQL" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/mongodb-dark.svg" /><img src="./assets/skills/mongodb-light.svg" height="24" align="absmiddle" alt="MongoDB" /></picture>
 </p>
 
 **🎨 Frontend & UI**
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111318" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/shadcn%2Fui-18181B?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/react-dark.svg" /><img src="./assets/skills/react-light.svg" height="24" align="absmiddle" alt="React" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/typescript-dark.svg" /><img src="./assets/skills/typescript-light.svg" height="24" align="absmiddle" alt="TypeScript" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/javascript-dark.svg" /><img src="./assets/skills/javascript-light.svg" height="24" align="absmiddle" alt="JavaScript" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/vite-dark.svg" /><img src="./assets/skills/vite-light.svg" height="24" align="absmiddle" alt="Vite" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/tailwindcss-dark.svg" /><img src="./assets/skills/tailwindcss-light.svg" height="24" align="absmiddle" alt="Tailwind CSS" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/shadcn-ui-dark.svg" /><img src="./assets/skills/shadcn-ui-light.svg" height="24" align="absmiddle" alt="shadcn/ui" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/zustand-dark.svg" /><img src="./assets/skills/zustand-light.svg" height="24" align="absmiddle" alt="Zustand" /></picture>
 </p>
 
 **☁️ Cloud & Observability**
 <p>
-  <img src="https://img.shields.io/badge/OpenTelemetry-1E293B?style=flat-square&logo=opentelemetry&logoColor=F5A800" alt="OpenTelemetry" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/New_Relic-008C99?style=flat-square&logo=newrelic&logoColor=white" alt="New Relic" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/opentelemetry-dark.svg" /><img src="./assets/skills/opentelemetry-light.svg" height="24" align="absmiddle" alt="OpenTelemetry" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/grafana-dark.svg" /><img src="./assets/skills/grafana-light.svg" height="24" align="absmiddle" alt="Grafana" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/prometheus-dark.svg" /><img src="./assets/skills/prometheus-light.svg" height="24" align="absmiddle" alt="Prometheus" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/new-relic-dark.svg" /><img src="./assets/skills/new-relic-light.svg" height="24" align="absmiddle" alt="New Relic" /></picture>&nbsp;<br />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/terraform-dark.svg" /><img src="./assets/skills/terraform-light.svg" height="24" align="absmiddle" alt="Terraform" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/kubernetes-dark.svg" /><img src="./assets/skills/kubernetes-light.svg" height="24" align="absmiddle" alt="Kubernetes" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/docker-dark.svg" /><img src="./assets/skills/docker-light.svg" height="24" align="absmiddle" alt="Docker" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/github-actions-dark.svg" /><img src="./assets/skills/github-actions-light.svg" height="24" align="absmiddle" alt="GitHub Actions" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/gcp-dark.svg" /><img src="./assets/skills/gcp-light.svg" height="24" align="absmiddle" alt="GCP" /></picture>
 </p>
 
 **🤖 Applied AI**
 <p>
-  <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI" />
-  <img src="https://img.shields.io/badge/Google_ADK-6D28D9?style=flat-square&logo=googlegemini&logoColor=white" alt="Google ADK" />
-  <img src="https://img.shields.io/badge/RAG-4F46E5?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Multi--Agent_Systems-7C3AED?style=flat-square" alt="Multi-Agent Systems" />
-  <img src="https://img.shields.io/badge/AI_Evaluation-0D9488?style=flat-square" alt="AI Evaluation" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/vertex-ai-dark.svg" /><img src="./assets/skills/vertex-ai-light.svg" height="24" align="absmiddle" alt="Vertex AI" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/google-adk-dark.svg" /><img src="./assets/skills/google-adk-light.svg" height="24" align="absmiddle" alt="Google ADK" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/rag-dark.svg" /><img src="./assets/skills/rag-light.svg" height="24" align="absmiddle" alt="RAG" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/multi-agent-systems-dark.svg" /><img src="./assets/skills/multi-agent-systems-light.svg" height="24" align="absmiddle" alt="Multi-Agent Systems" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/ai-evaluation-dark.svg" /><img src="./assets/skills/ai-evaluation-light.svg" height="24" align="absmiddle" alt="AI Evaluation" /></picture>
 </p>
 
 Explore the full interactive toolkit on my [portfolio](https://portfolio-ui-j3y5.onrender.com) →

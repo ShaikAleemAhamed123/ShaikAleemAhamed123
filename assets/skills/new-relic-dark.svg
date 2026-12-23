@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96.5" height="24" viewBox="0 0 96.5 24" role="img" aria-label="New Relic">
+  <title>New Relic</title>
+  <svg x="0" y="2" width="20" height="20" viewBox="0 0 256 296" preserveAspectRatio="xMidYMid meet"><path fill="#00ac69" d="M206.745 102.322v90.942L128 238.745v56.841l128-73.892V73.892z"/><path fill="#1ce783" d="m128 56.86l78.745 45.462L256 73.892L128 0L0 73.892l49.236 28.43z"/><path fill="#7D8590" d="M78.764 176.232v90.943L128 295.586V147.802L0 73.892v56.86z"/></svg>
+  <text x="26" y="17.4" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#E6EDF3" xml:space="preserve">New Relic</text>
+</svg>
